@@ -2,6 +2,12 @@
 @tailwind components;
 @tailwind utilities;
 
+@layer components {
+    .home-card {
+        @apply rounded-xl border border-slate-600/50 bg-slate-800/50 p-6 shadow-lg shadow-black/25 ring-1 ring-white/5 backdrop-blur-sm;
+    }
+}
+
 html {
     scroll-behavior: smooth;
     overflow-x: hidden;
