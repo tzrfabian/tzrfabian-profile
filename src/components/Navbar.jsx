@@ -59,7 +59,7 @@ export default function Navbar() {
                     navbarOpen && !isClosing ? 'animate-slidedown' : isClosing ? 'animate-slideup' : ''
                 }`}>
                     <li className="flex items-center p-1 font-semibold text-xl gap-x-2 text-gray-200 hover:text-cyan-600 duration-200 transform transition-all hover:scale-105 md:origin-center origin-left hover:translate-x-2 md:hover:translate-x-0">
-                    <Link href="/projects" className="flex items-center">
+                    <Link href="/#projects" className="flex items-center">
                         Projects
                     </Link>
                     </li>
