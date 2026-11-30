@@ -40,6 +40,7 @@ export default function Intro1() {
                 alt="Fabian Tenzara outdoors"
                 fill
                 priority
+                quality={100}
                 sizes="(min-width: 1024px) 352px, (min-width: 768px) 304px, 280px"
                 className="object-cover object-center"
               />

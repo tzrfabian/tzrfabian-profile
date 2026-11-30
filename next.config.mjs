@@ -6,6 +6,9 @@ const __dirname = dirname(__filename);
 
 /** @type {import('next').NextConfig} */
 const nextConfig = {
+  images: {
+    qualities: [75, 100],
+  },
   // Explicitly set the workspace root to silence the warning about multiple lockfiles
   // This ensures Next.js uses the current directory as the root, not the parent directory
   turbopack: {
