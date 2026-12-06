@@ -1,6 +1,6 @@
 import Intro1 from "../components/Intro1";
-import ContactList from "../components/ContactList";
 import Intro2 from "../components/Intro2";
+import ProjectsSection from "../components/ProjectsSection";
 
 export const metadata = {
   title: "Home | Fabian Tenzara",
@@ -9,11 +9,10 @@ export const metadata = {
 
 export default function Home() {
   return (
-<div className="overflow-x-hidden w-full">
-  <Intro1/>
-  <ContactList/>
-  <Intro2/>
-</div>
-
+    <div className="w-full overflow-x-hidden">
+      <Intro1 />
+      <Intro2 />
+      <ProjectsSection />
+    </div>
   );
 }

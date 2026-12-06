@@ -7,34 +7,16 @@
             "repository": "https://github.com/tzrfabian/kyokara-shopping",
             "deployLink": "https://kyokara.vercel.app/",
             "techStack": ["Next.js", "MongoDB", "TailwindCSS", "TypeScript"],
-            "thumbnail": "https://s6.imgcdn.dev/YUBNcO.png"
+            "thumbnail": "/images/Kyokara-ss.png"
         },
         {
             "id": 2,
-            "name": "clevr-studyRoom",
-            "description": "Online meeting room/study room learning platform for effective distance learning.",
-            "repository": "https://github.com/tzrfabian/clevr-studyroom",
-            "deployLink": "https://clevr.vercel.app/",
-            "techStack": ["Javascript", "Next.JS", "Firebase Realtime DB", "ReactJS", "TailwindCSS"],
-            "thumbnail": "https://s6.imgcdn.dev/YUBQan.png"
-        },
-        {
-            "id": 3,
-            "name": "animage",
-            "description": "Entertainment website to generate ordinary images into anime style images.",
-            "repository": "https://github.com/tzrfabian/IP-RMT52-tzrfabian",
+            "name": "Pull Tracker Widget",
+            "description": "Desktop Widget for help tracking pull of Gacha Game (Currently Honkai: Star Rail & Zenless Zone Zero)",
+            "repository": "https://github.com/tzrfabian/pull-tracker-widget",
             "deployLink": "",
-            "techStack": ["Node Js/Pg", "Express.js", "Sequelize", "PostgreSQL", "ReactJS", "TailwindCSS", "Fal API"],
-            "thumbnail": "https://s6.imgcdn.dev/YUBitg.png"
-        },
-        {
-            "id": 4,
-            "name": "clone-line",
-            "description": "Android mobile application cloning references from Facebook with color accents from the Line app.",
-            "repository": "https://github.com/tzrfabian/clone-line",
-            "deployLink": "https://expo.dev/preview/update?message=refactor%3A%20changing%20httpLink%20uri&updateRuntimeVersion=1.0.0&createdAt=2024-09-23T01%3A56%3A22.287Z&slug=exp&projectId=b4a40ace-2f4e-4162-8cdd-c10534e97d5d&group=07c6dcd3-4c99-4628-9f3a-74a0117239ae",
-            "techStack": [" Javascript", "GraphQL", "MongoDB", "React Native"],
-            "thumbnail": ""
+            "techStack": ["Python", "Tkinter"],
+            "thumbnail": "/images/pull-tracker.png"
         }
     ]
 }
