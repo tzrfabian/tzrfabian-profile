@@ -16,7 +16,7 @@
             "repository": "https://github.com/tzrfabian/pull-tracker-widget",
             "deployLink": "",
             "techStack": ["Python", "Tkinter"],
-            "thumbnail": ""
+            "thumbnail": "/images/pull-tracker.png"
         }
     ]
 }
