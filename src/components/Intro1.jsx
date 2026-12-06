@@ -1,6 +1,5 @@
-import Image from "next/image";
-import image from "../../public/img_pic.jpg";
 import ContactList from "./ContactList";
+import ProfileImageFlip from "./ProfileImageFlip";
 
 export default function Intro1() {
   return (
@@ -24,41 +23,17 @@ export default function Intro1() {
               "Don't let the perfect future you give the current you a hard time"
             </p>
             <p className="mt-4 max-w-xl text-base leading-relaxed text-gray-400 sm:text-lg">
-              I currently enjoy to learn new interests such as sports, music, and history.
+              Currently enjoy to learn new interests such as sports, music, and history.
             </p>
             <ContactList />
         </div>
 
-        <div className="group relative mx-auto w-full max-w-xs [perspective:1000px] md:mr-0 md:max-w-[19rem] lg:max-w-[22rem]">
+        <div className="relative mx-auto w-full max-w-xs md:mr-0 md:max-w-[19rem] lg:max-w-[22rem]">
             <div
               className="absolute -bottom-3 -right-3 h-full w-full rounded-[1.75rem] border border-emerald-400/40"
               aria-hidden="true"
             />
-            <div className="relative aspect-[4/5]">
-              <div className="absolute inset-0 [transform-style:preserve-3d] transition-transform duration-700 ease-in-out group-hover:[transform:rotateY(180deg)] motion-reduce:transition-none">
-                <div className="absolute inset-0 overflow-hidden rounded-[1.75rem] bg-slate-800 [backface-visibility:hidden]">
-                  <Image
-                    src={image}
-                    alt="Fabian pic"
-                    fill
-                    priority
-                    quality={100}
-                    sizes="(min-width: 1024px) 352px, (min-width: 768px) 304px, 280px"
-                    className="object-cover object-center"
-                  />
-                </div>
-                <div className="absolute inset-0 overflow-hidden rounded-[1.75rem] bg-slate-800 [backface-visibility:hidden] [transform:rotateY(180deg)]">
-                  <Image
-                    src="/images/image-ss.png"
-                    alt="Fabian pic 2"
-                    fill
-                    quality={100}
-                    sizes="(min-width: 1024px) 352px, (min-width: 768px) 304px, 280px"
-                    className="object-cover object-center"
-                  />
-                </div>
-              </div>
-            </div>
+            <ProfileImageFlip />
         </div>
       </div>
     </section>
