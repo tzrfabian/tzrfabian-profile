@@ -16,9 +16,7 @@ export default function Intro2() {
             About me
           </h2>
           <p className="max-w-3xl text-base leading-relaxed text-gray-300 sm:text-lg">
-            I’m a collaborative developer who likes learning by building. Away from
-            work, I keep up with the technology around me—from computer components
-            and games to consoles and mobile devices.
+            My full name is Muhammad Habib Fabian Tenzara. I’m a collaborative developer who likes learning by building. Away from work, I keep up with the technology around me—from computer components and games to consoles and mobile devices. I’m currently building my skills in JavaScript, TypeScript, and Python.
           </p>
         </div>
 

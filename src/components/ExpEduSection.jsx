@@ -25,6 +25,8 @@ export default function ExpEdu() {
               <li>Develop internal tools, automations, and APIs for data and business workflows.</li>
               <li>Build LLM-based chatbots and maintain the company website.</li>
               <li>Manage applications, deployed APIs, and databases with Easypanel.</li>
+              <li>Manage and update the company website using WordPress.</li>
+              <li>Manage and maintain applications, deployed APIs, and database services using Easypanel (Docker-based)</li>
             </ul>
           </article>
 
@@ -40,8 +42,10 @@ export default function ExpEdu() {
             </div>
             <p className="mt-1 text-sm text-gray-400">Jakarta, Indonesia</p>
             <ul className="mt-4 list-disc space-y-2 pl-5 text-sm leading-relaxed text-gray-300 sm:text-base">
-              <li>Supported MyTelkomsel operations, service deployments, app builds, and feature testing.</li>
-              <li>Assisted with FUT, UAT, non-functional testing, and performance monitoring.</li>
+              <li>Worked for the MyTelkomsel mobile application as part of the Operation & Support Team.</li>
+              <li>Assisted with deploying APIs & services, building the app, and supporting feature testing.</li>
+              <li>Supported application system testing, including FUT, UAT, and Non-Functional Testing.</li>
+              <li>Monitored the application's performance.</li>
             </ul>
           </article>
         </div>
