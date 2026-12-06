@@ -8,6 +8,15 @@
             "deployLink": "https://kyokara.vercel.app/",
             "techStack": ["Next.js", "MongoDB", "TailwindCSS", "TypeScript"],
             "thumbnail": "/images/Kyokara-ss.png"
+        },
+        {
+            "id": 2,
+            "name": "Pull Tracker Widget",
+            "description": "Desktop Widget for help tracking pull of Gacha Game (Currently Honkai: Star Rail & Zenless Zone Zero)",
+            "repository": "https://github.com/tzrfabian/pull-tracker-widget",
+            "deployLink": "",
+            "techStack": ["Python", "Tkinter"],
+            "thumbnail": ""
         }
     ]
 }
