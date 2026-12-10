@@ -3,8 +3,8 @@ import Intro2 from "../components/Intro2";
 import ProjectsSection from "../components/ProjectsSection";
 
 export const metadata = {
-  title: "Home | Fabian Tenzara",
-  description: "Fabian Tenzara's portfolio - Here you can find information about my background, experience, and projects.",
+  title: "Fabian Tenzara | Profile",
+  description: "Welcome to my personal website. Here you can find information about my background, experience, and projects.",
 };
 
 export default function Home() {

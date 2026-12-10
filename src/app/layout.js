@@ -18,13 +18,16 @@ const geistMono = localFont({
 export const metadata = {
   metadataBase: new URL('https://fabian.tenzara.my.id'),
   title: {
-    default: "Home | Fabian Tenzara",
-    template: "%s | tzrfabian"
+    default: "Fabian Tenzara | Profile",
+    template: "%s | Fabian Tenzara"
   },
   description: "Welcome to my personal website. Here you can find information about my background, experience, and projects.",
-  keywords: ["Fabian Tenzara", "Software Developer", "Portfolio", "Projects"],
+  keywords: ["Fabian Tenzara", "Software Developer", "Portfolio", "Projects", "Profile"],
   authors: [{ name: "Fabian Tenzara" }],
   creator: "Fabian Tenzara",
+  alternates: {
+    canonical: '/',
+  },
   robots: {
     index: true,
     follow: true,
@@ -41,12 +44,12 @@ export const metadata = {
     locale: 'en_US',
     url: 'https://fabian.tenzara.my.id',
     siteName: "tzrfabian",
-    title: "Home | Fabian Tenzara",
+    title: "Fabian Tenzara | Profile",
     description: "Welcome to my personal website. Here you can find information about my background, experience, and projects.",
   },
   twitter: {
     card: 'summary_large_image',
-    title: "Home | Fabian Tenzara",
+    title: "Fabian Tenzara | Profile",
     description: "Welcome to my personal website. Here you can find information about my background, experience, and projects.",
   },
 };
