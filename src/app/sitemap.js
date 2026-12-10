@@ -1,12 +1,7 @@
-export default async function sitemap() {
-  const baseUrl = 'https://fabian.tenzara.my.id';
-
+export default function sitemap() {
   return [
     {
-      url: baseUrl,
-      lastModified: new Date(),
-      changeFrequency: 'monthly',
-      priority: 1,
+      url: 'https://fabian.tenzara.my.id/',
     },
   ];
 }
