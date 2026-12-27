@@ -1,3 +1,4 @@
+import Image from "next/image";
 import ContactList from "./ContactList";
 import ProfileImageFlip from "./ProfileImageFlip";
 
@@ -22,8 +23,22 @@ export default function Intro1() {
             <p className="mt-6 text-xl leading-snug text-slate-200 sm:text-lg">
               "Don't let the perfect future you give the current you a hard time"
             </p>
-            <p className="mt-4 max-w-xl text-base leading-relaxed text-gray-400 sm:text-lg">
+            <p className="mt-4 flex max-w-xl items-center gap-2 text-base leading-relaxed text-gray-400 sm:text-lg">
+              <Image
+                src="/images/kafka-chill.png"
+                alt=""
+                width={36}
+                height={36}
+                className="h-9 w-9 shrink-0 object-contain"
+              />
               ~ Certified Kafka Lover ~
+              <Image
+                src="/images/kafka-chill.png"
+                alt=""
+                width={36}
+                height={36}
+                className="h-9 w-9 shrink-0 object-contain"
+              />
             </p>
             <ContactList />
         </div>
