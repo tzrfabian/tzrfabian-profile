@@ -23,7 +23,7 @@ export default function Intro1() {
               "Don't let the perfect future you give the current you a hard time"
             </p>
             <p className="mt-4 max-w-xl text-base leading-relaxed text-gray-400 sm:text-lg">
-              Currently enjoy to learn new interests such as sports, music, and history.
+              ~ Certified Kafka Lover ~
             </p>
             <ContactList />
         </div>
